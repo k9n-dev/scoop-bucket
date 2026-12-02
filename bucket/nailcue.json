@@ -1,13 +1,13 @@
 {
-    "version": "0.1.0",
+    "version": "0.1.1",
     "description": "Tray app that gently reminds you when a hand moves towards your mouth (local camera detection)",
     "homepage": "https://github.com/k9n-dev/nail-cue",
     "license": "MIT",
     "notes": "NailCue is not code-signed. If you update via Scoop, turn off 'Check for updates' in NailCue's settings: the in-app updater would install a second copy outside Scoop.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/k9n-dev/nail-cue/releases/download/v0.1.0/NailCue-0.1.0-win-x64.exe#/dl.7z",
-            "hash": "14fb19c2c4c1bc27b95c2d5d6475e197c40ddac402f264554a864d4824c80e37",
+            "url": "https://github.com/k9n-dev/nail-cue/releases/download/v0.1.1/NailCue-0.1.1-win-x64.exe#/dl.7z",
+            "hash": "cc85a6c8554809695e591108ae0722a32b3142178bcab33013a8edcb86965ce0",
             "pre_install": [
                 "$archive = Get-ChildItem -LiteralPath $dir -Recurse -Filter 'app-64.7z' | Select-Object -First 1",
                 "Expand-7zipArchive $archive.FullName $dir",
@@ -15,8 +15,8 @@
             ]
         },
         "arm64": {
-            "url": "https://github.com/k9n-dev/nail-cue/releases/download/v0.1.0/NailCue-0.1.0-win-arm64.exe#/dl.7z",
-            "hash": "efda6dd3f24de1238b9bac897381c67cc8ccca2847f43b8ff3523a3f5c14e5e6",
+            "url": "https://github.com/k9n-dev/nail-cue/releases/download/v0.1.1/NailCue-0.1.1-win-arm64.exe#/dl.7z",
+            "hash": "9fabd5db98531c0dfef1ea6a0842c35d4b2805885e03f73bcac7b7b0ca5c7568",
             "pre_install": [
                 "$archive = Get-ChildItem -LiteralPath $dir -Recurse -Filter 'app-arm64.7z' | Select-Object -First 1",
                 "Expand-7zipArchive $archive.FullName $dir",
